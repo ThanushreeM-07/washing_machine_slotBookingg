@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hostel Washing Machine Slot Booking - Pink Glam Edition</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="background-bubbles"></div>
+
+<header>
+  <h1>✨ Jasmine Hostel Washing Machine Slot Booking ✨</h1>
+</header>
+
+<div class="container">
+  <div class="selectors">
+    <label>
+      Select Date:
+      <select id="dateSelect"></select>
+    </label>
+    <label>
+      Automatic:
+      <select id="autoFloorSelect">
+        <option value="">-- Choose Floor --</option>
+      </select>
+    </label>
+    <label>
+      Normal:
+      <select id="normalFloorSelect">
+        <option value="">-- Choose Floor --</option>
+      </select>
+    </label>
+  </div>
+
+  <div id="machineInfo" class="machine-type"></div>
+  <div id="slotsContainer" class="slots"></div>
+</div>
+
+<!-- Popup Modal for booking info -->
+<div id="infoModal" class="modal" style="display:none;">
+  <div class="modal-content">
+    <span class="close-btn" id="closeModal">&times;</span>
+    <h2>Booking Details</h2>
+    <p id="bookingDetails"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
